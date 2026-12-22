@@ -296,14 +296,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="335.57882819298334" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="335.57882819298334" y="0" width="35.27800048421826" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="370.85682867720163" y="0" width="34.705514365112535" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="405.5623430423142" y="0" width="26.48158555855947" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="432.04392860087364" y="0" width="11.911359473256063" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="443.95528807412967" y="0" width="7.975610947887739" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="451.93089902201746" y="0" width="4.77322996991444" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="456.70412899193184" y="0" width="3.2958710080681546" height="8" fill="#162221"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="334.18336994791" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="334.18336994791" y="0" width="34.94661343487858" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="369.12998338278857" y="0" width="34.37950501527948" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="403.5094883980681" y="0" width="26.232828418709296" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="429.74231681677736" y="0" width="11.799469053864739" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="441.5417858706421" y="0" width="7.900691333895327" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="449.4424772045374" y="0" width="7.2926118461669205" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="456.73508905070435" y="0" width="3.2649109492956483" height="8" fill="#162221"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -315,8 +315,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>25.1 MB</div>
-                                <div>72.95%</div>
+                                <div>25.2 MB</div>
+                                <div>72.65%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -328,7 +328,7 @@
                             </div>
                             <small>
                                 <div>2.60 MB</div>
-                                <div>7.54%</div>
+                                <div>7.47%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -340,7 +340,7 @@
                             </div>
                             <small>
                                 <div>891 kB</div>
-                                <div>2.59%</div>
+                                <div>2.57%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -351,8 +351,8 @@
                                 Dart
                             </div>
                             <small>
-                                <div>357 kB</div>
-                                <div>1.04%</div>
+                                <div>550 kB</div>
+                                <div>1.59%</div>
                             </small>
                         </div>
                     </section>
@@ -366,7 +366,7 @@
                             </div>
                             <small>
                                 <div>2.64 MB</div>
-                                <div>7.67%</div>
+                                <div>7.6%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -378,7 +378,7 @@
                             </div>
                             <small>
                                 <div>1.98 MB</div>
-                                <div>5.76%</div>
+                                <div>5.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -390,7 +390,7 @@
                             </div>
                             <small>
                                 <div>596 kB</div>
-                                <div>1.73%</div>
+                                <div>1.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -402,7 +402,7 @@
                             </div>
                             <small>
                                 <div>246 kB</div>
-                                <div>0.72%</div>
+                                <div>0.71%</div>
                             </small>
                         </div>
                     </section>
@@ -459,9 +459,9 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.6340640809443507 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0.6339113680154143 329"/>
                                     <text x="60" y="50" dominant-baseline="central">8</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4151</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4152</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
@@ -488,7 +488,7 @@
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                     <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="0 329"/>
                                     <text x="60" y="50" dominant-baseline="central">0</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1003</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1004</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
@@ -498,7 +498,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 22 Dec 2026, 03:42:00 (timezone Europe/Istanbul) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 22 Dec 2026, 17:10:35 (timezone Europe/Istanbul) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
